@@ -40,6 +40,11 @@ brand/logo/     # concept di logo (SVG, board di presentazione)
 - [`docs/studio-design-scientifico.md`](docs/studio-design-scientifico.md) — audit del brand, specifica del formato, tre concept di logo e lo studio scientifico (marketing science e neuroscienze) che fonda ogni scelta, con livelli di evidenza e bibliografia verificata.
 - Concept logo: `brand/logo/concept-a-bacino.svg` (raccomandato), `concept-b-goccia.svg`, `concept-c-grembo.svg`.
 
+## Materiali di stampa
+
+- [`brand/print/README.md`](brand/print/README.md) — **biglietti da visita (retto/retro), timbro tondo Ø 40 mm e scheda tecnica A4** pronti per Vistaprint e altre tipografie: PDF vettoriali con vivo 3 mm, testi tracciati, guida passo-passo all'ordine e checklist.
+- Rigenerabili con `python3 brand/print/src/build_print.py` (legge il brandbook e `lib/site.ts`).
+
 ## Configurazione
 
 - I dati del sito (telefono, indirizzi, recapiti) sono centralizzati in [`lib/site.ts`](lib/site.ts).

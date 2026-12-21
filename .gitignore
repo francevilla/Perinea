@@ -33,3 +33,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .env*
+
+# materiali di stampa: font scaricati dal generatore (OFL, scaricabili) e zip di consegna
+/brand/print/src/fonts/
+/brand/print/*.zip
